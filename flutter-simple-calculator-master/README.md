@@ -46,13 +46,13 @@ test/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/flutter-simple-calculator.git
+git clone https://github.com/Ravidataanalyst/Flutter-Simple-Calculator.git
 ```
 
 2. Navigate to the project directory
 
 ```bash
-cd flutter-simple-calculator
+cd Flutter-Simple-Calculator
 ```
 
 3. Install dependencies
